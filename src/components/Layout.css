@@ -1,0 +1,13 @@
+.main-content {
+    padding: 0;
+    width: 100%;
+}
+
+@media (min-width: 1024px) {
+    .main-content {
+        padding-left: 140px;
+        /* Navbar width + margin */
+        padding-right: 2rem;
+        padding-top: 2rem;
+    }
+}

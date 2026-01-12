@@ -1,0 +1,125 @@
+:root {
+  --color-dark-blue: #10141f;
+  --color-semi-dark-blue: #161d2f;
+  --color-greyish-blue: #5a698f;
+  --color-red: #fc4747;
+  --color-white: #ffffff;
+  --font-family: 'Outfit', sans-serif;
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-dark-blue);
+  color: var(--color-white);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-dark-blue);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-greyish-blue);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-red);
+}
+
+/* Utilities */
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.heading-l {
+  font-size: 2rem;
+  font-weight: 300;
+}
+
+.heading-m {
+  font-size: 1.5rem;
+  font-weight: 300;
+}
+
+.heading-s {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.heading-xs {
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+.body-m {
+  font-size: 0.9375rem;
+  font-weight: 300;
+}
+
+.body-s {
+  font-size: 0.8125rem;
+  font-weight: 300;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(22, 29, 47, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Shared Utilities */
+.section-title {
+  margin-bottom: 1.5rem;
+  margin-top: 2rem;
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  row-gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .media-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    row-gap: 2rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .media-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2.5rem;
+    row-gap: 2rem;
+  }
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}

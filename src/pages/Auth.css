@@ -1,0 +1,84 @@
+.auth-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 1.5rem;
+}
+
+.auth-logo {
+    margin-bottom: 3.5rem;
+}
+
+.auth-card {
+    background-color: var(--color-semi-dark-blue);
+    padding: 2rem;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 0.5rem;
+}
+
+.auth-input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--color-greyish-blue);
+    padding: 0 0 1rem 1rem;
+    color: var(--color-white);
+    outline: none;
+    font-family: inherit;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.auth-input:focus {
+    border-bottom-color: var(--color-white);
+}
+
+.auth-input::placeholder {
+    color: var(--color-white);
+    opacity: 0.5;
+}
+
+.btn-primary {
+    background-color: var(--color-red);
+    color: var(--color-white);
+    padding: 1rem;
+    border-radius: 6px;
+    transition: var(--transition);
+    margin-top: 1.5rem;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-white);
+    color: var(--color-dark-blue);
+}
+
+.auth-link {
+    color: var(--color-red);
+    margin-left: 0.5rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem;
+}
+
+.mt-4 {
+    margin-top: 1.5rem;
+}
